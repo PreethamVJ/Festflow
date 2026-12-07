@@ -1,0 +1,51 @@
+Unhandled error: SyntaxError: Expected property name or '}' in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at parse (D:\FestFlow\backend\node_modules\body-parser\lib\types\json.js:96:19)
+    at D:\FestFlow\backend\node_modules\body-parser\lib\read.js:146:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (D:\FestFlow\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\FestFlow\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\FestFlow\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{studentId:6b02ab83e0d68a4ac4b65f88,eventId:6b02abca2ace6559aa0b92e7}',
+  type: 'entity.parse.failed'
+}
+Unhandled error: SyntaxError: Expected property name or '}' in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at parse (D:\FestFlow\backend\node_modules\body-parser\lib\types\json.js:96:19)
+    at D:\FestFlow\backend\node_modules\body-parser\lib\read.js:146:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (D:\FestFlow\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\FestFlow\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\FestFlow\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{studentId:notanid,eventId:6b02abca2ace6559aa0b92e7}',
+  type: 'entity.parse.failed'
+}
+Unhandled error: SyntaxError: Expected property name or '}' in JSON at position 1
+    at JSON.parse (<anonymous>)
+    at parse (D:\FestFlow\backend\node_modules\body-parser\lib\types\json.js:96:19)
+    at D:\FestFlow\backend\node_modules\body-parser\lib\read.js:146:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (D:\FestFlow\backend\node_modules\raw-body\index.js:238:16)
+    at done (D:\FestFlow\backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (D:\FestFlow\backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  expose: true,
+  statusCode: 400,
+  status: 400,
+  body: '{studentId:000000000000000000000000,eventId:6b02abca2ace6559aa0b92e7}',
+  type: 'entity.parse.failed'
+}
